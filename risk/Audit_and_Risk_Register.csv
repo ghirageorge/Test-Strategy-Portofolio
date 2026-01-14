@@ -1,0 +1,3 @@
+RiskID,Description,Impact,Likelihood,Mitigation,Owner,Status
+R-001,High flake rate due to unstable selectors,High,Medium,Adopt locator policy; quarantine + fix within 2 sprints,CoE,Open
+R-002,Data drift in sandboxes,Medium,High,Seeded test datasets; refresh cadence; data builder scripts,Squad QA,Open

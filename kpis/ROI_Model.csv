@@ -1,0 +1,2 @@
+Flow,ManualTimePerRunMin,RunsPerNight,AutomatedTimePerRunMin,HoursSavedPerNight
+Login->Account->Opportunity->SubmitApproval,12,30,3,4.5

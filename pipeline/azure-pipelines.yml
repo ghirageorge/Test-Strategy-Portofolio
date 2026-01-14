@@ -1,0 +1,20 @@
+# azure-pipelines.yml (sample)
+trigger:
+  branches:
+    include: [ main ]
+
+stages:
+- stage: QA
+  jobs:
+  - job: smoke
+    steps:
+    - script: echo "Run low-code smoke tests (Copado/Tosca/AccelQ)"
+    - script: echo "Publish JUnit XML and artifacts"
+
+- stage: Nightly
+  condition: and(succeeded(), eq(variables['Build.Reason'], 'Schedule'))
+  jobs:
+  - job: critical_path
+    steps:
+    - script: echo "Run critical-path suite"
+    - script: echo "Check flake rate < 2% and duration budget"
